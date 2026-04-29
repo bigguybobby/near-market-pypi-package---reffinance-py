@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reffinance-py"
+version = "0.1.0"
+description = "Typed Python SDK helpers for Ref Finance on NEAR"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "cleaner_squad"}]
+keywords = ["near", "ref-finance", "defi", "amm", "python"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Typing :: Typed",
+  "License :: OSI Approved :: MIT License"
+]
+
+[project.urls]
+Homepage = "https://github.com/bigguybobby/near-market-pypi-package---reffinance-py"
+
+[tool.setuptools.packages.find]
+include = ["reffinance_py*"]
+
+[tool.setuptools.package-data]
+reffinance_py = ["py.typed"]
